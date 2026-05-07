@@ -1,7 +1,14 @@
+import Stats from '../Stats'
+import Countdown from '../Countdown'
+import History from '../History'
+
+
 export default function Dashboard(){
       return(
-            <div>
-                  Dashboard
-            </div>
+            <section id="dashboard">
+                  <Stats />
+                  <Countdown />
+                  <History />
+            </section>
       )
 }
